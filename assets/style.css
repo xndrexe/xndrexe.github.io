@@ -124,6 +124,23 @@ a { color: var(--accent); }
 .qa__src { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 
 /* Цены */
+.setup {
+  display: grid; grid-template-columns: 5fr 6fr; gap: 48px; align-items: center;
+  margin-top: 40px; padding-bottom: 48px; border-bottom: 1px solid var(--line);
+}
+.setup img { display: block; width: 100%; height: auto; border-radius: var(--radius); }
+.setup p { margin-top: 12px; }
+.setup__price { color: var(--muted); font-size: 14px; }
+.setup__price strong { display: block; font-size: 22px; color: var(--ink); }
+.setup .btn { margin-top: 16px; text-align: center; }
+@media (max-width: 900px) {
+  .setup { grid-template-columns: 1fr; gap: 24px; }
+  .setup img { max-width: 520px; }
+}
+@media (max-width: 370px) {
+  .brand { white-space: normal; line-height: 1.2; gap: 8px; }
+  .top__row .btn { padding: 0 12px; }
+}
 .prices { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; margin-top: 48px; }
 .prices__group h3 { margin-bottom: 16px; }
 .price-list { margin: 0; padding: 0; list-style: none; }
